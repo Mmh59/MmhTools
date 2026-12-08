@@ -1,0 +1,62 @@
+# Rust / Cargo
+target/
+**/*.rs.bk
+*.pdb
+
+# Dossiers de sortie et anciens fichiers
+# Rust / Cargo
+target/
+**/*.rs.bk
+*.pdb
+
+# Dossiers de sortie et anciens fichiers
+sortie/
+old_project/
+forge_temp*/
+
+# Configuration et sessions locales générées à l'exécution
+settings.json
+forge_session_*.json
+
+# Logs et sorties de débogage
+log*.txt
+run_out.txt
+run_err.txt
+*.log
+
+# Outils externes et modèles IA (binaires lourds)
+tools/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
+forge_temp*/
+
+# Configuration et sessions locales générées à l'exécution
+settings.json
+forge_session_*.json
+
+# Logs et sorties de débogage
+log*.txt
+run_out.txt
+run_err.txt
+*.log
+
+# Outils externes et modèles IA (binaires lourds)
+tools/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+.env

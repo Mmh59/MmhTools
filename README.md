@@ -35,10 +35,12 @@ Hub d'utilitaires multimédia et système natif développé en **Rust** (`eframe
 ## Prérequis
 
 1. **Rust & Cargo** (édition 2021) — [rustup.rs](https://rustup.rs/)
-2. **FFmpeg & FFprobe** : installés dans le `PATH` système (ou renseignés dans les paramètres de l'application).
-3. **Outils IA optionnels** (à placer dans `tools/` ou à configurer dans les paramètres) :
-   - `tools/realesrgan/realesrgan-ncnn-vulkan.exe` (avec son dossier `models/`) pour l'upscaling Real-ESRGAN.
-   - `tools/rife/rife-ncnn-vulkan.exe` (avec ses dossiers de modèles, ex. `rife-v4.6/`, `rife-anime/`) pour l'interpolation de frames RIFE.
+2. **Dépendances externes (installables depuis l'application)** :
+   - **FFmpeg & FFprobe** (requis pour la compression et l'amélioration vidéo).
+   - **Real-ESRGAN Vulkan** (optionnel, pour l'upscaling IA).
+   - **RIFE Vulkan** (optionnel, pour l'interpolation de frames 60/120 FPS).
+
+   > 💡 **Installation automatique intégrée** : ces binaires lourds ne sont pas stockés sur GitHub. Au premier lancement, ouvrez l'onglet **Paramètres** de Forge Hub et cliquez sur **« ⬇ Installer les manquants »** (ou sur le bouton **« ⬇ Installer »** de chaque outil) pour télécharger automatiquement les archives officielles et les installer dans `tools/` (`tools/ffmpeg/`, `tools/realesrgan/`, `tools/rife/`). Les binaires déjà présents dans votre `PATH` système sont également détectés automatiquement.
 
 ## Compilation et lancement
 
